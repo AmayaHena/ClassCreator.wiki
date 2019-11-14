@@ -8,7 +8,7 @@
 
 [[File Customization]]
 
-[[Using Examples]]
+[[Examples]]
 
 # Complex Architecture
 
@@ -16,7 +16,7 @@
 
 [[File Formating]]
 
-[[Complex Architecture Examples]]
+[[Examples]]
 
 # Files Sample
 
