@@ -47,6 +47,7 @@ And we add -i for inheritance (for this case from "Test" class) :
 ./classCreator Test -i Game Sound Input
 ```
 The output will be the same, but all your files will get an inheritance.
+
 ---
 This is the same logic for the 'I' (Interface) option.
 Aswell you can generate a project with inheritance on interface.
