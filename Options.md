@@ -1,3 +1,8 @@
+Basic Usage :
+```
+classCreator [Project Name] [-miMCfA] ...
+```
+---
 ClassCreator is a programm who need parameters to be used.
 There is some options for,
 
