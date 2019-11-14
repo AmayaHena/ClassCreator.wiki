@@ -6,9 +6,9 @@
 
 [[Options]]
 
-[[Using Examples]]
-
 [[File Customization]]
+
+[[Using Examples]]
 
 # Complex Architecture
 
