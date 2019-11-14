@@ -24,6 +24,7 @@ Others :
 - 'm' : for a main.cpp (main function)
 ```
 
+**WARNINGS** :
 
 ClassCreator will automatically create a folder for your project base.
 
