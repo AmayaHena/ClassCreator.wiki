@@ -4,9 +4,9 @@
 
 # Using
 
-# Examples
-
 [[Options]]
+
+[[Examples]]
 
 [[File Customization]]
 
