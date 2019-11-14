@@ -6,10 +6,14 @@
 
 [[Options]]
 
-[[Examples]]
+[[Using Examples]]
 
 [[File Customization]]
 
 # Complex Architecture
 
+[[Explanation]]
+
 [[File Formating]]
+
+[[Complex Architecture Examples]]
