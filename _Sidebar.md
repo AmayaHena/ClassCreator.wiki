@@ -17,3 +17,19 @@
 [[File Formating]]
 
 [[Complex Architecture Examples]]
+
+# Files Sample
+
+[[main.cpp]]
+
+[[file.cpp]]
+
+[[file.hpp]]
+
+[[interface.hpp]]
+
+[[makefile]]
+
+[[CMakefile.txt]]
+
+[[header.txt]]
