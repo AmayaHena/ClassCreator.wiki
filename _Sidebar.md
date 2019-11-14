@@ -20,7 +20,7 @@
 
 # Files Sample
 
-[[Explanation]]
+[[Explanation Sample]]
 
 [[main.cpp]]
 
