@@ -11,3 +11,4 @@ It handle :
 
 This Wiki is here to explain how to use this programm.
 You can find more exemple in the doc folder in the repo.
+I am calling "complex architecture", an architecture project with several level of indentation.
