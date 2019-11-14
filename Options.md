@@ -25,5 +25,7 @@ Others :
 ```
 
 ClassCreator will automatically create a folder for your project base.
+
+
 Inside This folder ClassCreator will create 2 other folders, src/ and inc/ folders.
 All files will have his own folder (except .hpp & Interface).
