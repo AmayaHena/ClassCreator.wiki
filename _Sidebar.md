@@ -2,7 +2,9 @@
 
 [[Home]]
 
-# Using ClassCreator
+# Using
+
+# Examples
 
 [[Options]]
 
