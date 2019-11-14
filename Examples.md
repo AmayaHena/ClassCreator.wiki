@@ -12,7 +12,7 @@ Created dir : Test/src
 File Test/inc/Test created
 File Test/src/Test created
 ```
-
+---
 You can also create a project by passing your subfiles as arguments :
 ```
 ./classCreator Test Game Sound Input
@@ -37,7 +37,7 @@ File Test/inc/Input/Input created
 Created dir : Test/src/Input
 File Test/src/Input/Input created
 ```
-
+---
 If we take the same example as :
 ```
 ./classCreator Test Game Sound Input
@@ -47,3 +47,14 @@ And we add -i for inheritance (for this case from "Test" class) :
 ./classCreator Test -i Game Sound Input
 ```
 The output will be the same, but all your files will get an inheritance.
+---
+This is the same logic for the 'I' (Interface) option.
+Aswell you can generate a project with inheritance on interface.
+Example :
+```
+./classCreator Test -iI Game Sound Input
+```
+Or :
+```
+./classCreator Test -i -I Game Sound Input
+```
