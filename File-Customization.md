@@ -7,6 +7,7 @@ In Folder config you can find 6 files :
 - header.txt (you can place your header here and the program will write it in every file(s) except Makefile & CMakeLists.txt)
 
 You can find some example in File Sample.
+
 ---
 
 You can edit theses files above.
