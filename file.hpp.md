@@ -71,7 +71,7 @@ class /*#!FileName*//*#!InheritanceHpp*/ {
 
     private:
 
-        int &/*#!FileName*/>>(std::string s);
+        /*#!FileName*/ &operator>>(std::string s);
 
 };
 
