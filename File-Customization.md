@@ -55,6 +55,14 @@ file.hpp :
 
 ---
 
+interface.hpp :
+- /*#!Header*/ : There will be your header                                    [reference to header.txt]
+- /*#!FileName*/ : is the name of your file and of your class                 [X]
+- /*#!IncludeInheritanceHpp*/ : Include to the source file of you inheritance [#include "X.hpp"]
+- /*#!InheritanceHpp*/ : if needed there will be the inheritance              [ : puclic X ]
+
+---
+
 makefile :
 - /*#!ProgramName*/ : is the name of your programm      [X]
 - /*#!SrcMakefile*/ : there will be your source file(s) [src/.../X.cpp]
