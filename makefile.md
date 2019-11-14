@@ -8,19 +8,19 @@ Basic configuration:
 
 NAME			=	/*#!ProgramName*/
 
-CXX				=	g++
+CXX			=	g++
 
 CXXFLAGS		=	-Wall -Wextra
 
-SRC				=	/*#!SrcMakefile*/
+SRC			=	/*#!SrcMakefile*/
 
-CPPFLAGS	    =	-I inc
+CPPFLAGS	        =	-I inc
 
 LD_DIRS			=	-I
 
-LDFLAGS	        =
+LDFLAGS	                =
 
-SRCOBJ	        =	$(SRC:.cpp=.o)
+SRCOBJ	                =	$(SRC:.cpp=.o)
 
 # ---------------------------------------- #
 #                 RULES			   #
