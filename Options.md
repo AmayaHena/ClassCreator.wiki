@@ -6,10 +6,10 @@ Required :
 As first argument you need to write your project name.
 ```
 
-Program Architecture :
+Program Architecture (for more information, go to complex Architecture) :
 ```
-- 'A' : this option must be followed by a file .txt with the good file formating (for more information, go to complex Architecture)
-- 'i' : for inheritance on your whole project (for more information, go to complex Architecture)
+- 'A' : this option must be followed by a file .txt with the good file formating
+- 'i' : for inheritance on your whole project 
 - 'I' : as for inheritance this will add an Interface on your whole project
 ```
 
