@@ -6,14 +6,18 @@ In Folder config you can find 6 files :
 - CMakeLists.txt (what your CMakeLists.txt will looks like)
 - header.txt (you can place your header here and the program will write it in every file(s) except Makefile & CMakeLists.txt)
 ---
+
 You can edit theses files above.
+
 Just some explaination below to know how to edit them.
+
 ---
 
 WARNING :
 First, never change their location and their names!
 Second, watch out about the tag, if you don't pay attention it won't be able to compile!
 
+---
 
 For EVERY files the syntax for variables is :
 /*#!Variable*/
