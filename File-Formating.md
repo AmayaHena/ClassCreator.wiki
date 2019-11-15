@@ -28,16 +28,16 @@ Will give you this architecture :
 *projectName*/inc/GameObject/Player
 *projectName*/inc/GameObject/Enemy
 *projectName*/inc/GameObject/Weapon/Axe
-*projectName*/inc/GameObject/Sword
-*projectName*/inc/GameObject/Rock
+*projectName*/inc/GameObject/Weapon/Sword
+*projectName*/inc/GameObject/Weapon/Rock
 
 *projectName*/src/GameObject/Potion/Heal
 *projectName*/src/GameObject/Potion/Damage
 *projectName*/src/GameObject/Player
 *projectName*/src/GameObject/Enemy
 *projectName*/src/GameObject/Weapon/Axe
-*projectName*/src/GameObject/Sword
-*projectName*/src/GameObject/Rock
+*projectName*/src/GameObject/Weapon/Sword
+*projectName*/src/GameObject/Weapon/Rock
 ```
 
 ---
