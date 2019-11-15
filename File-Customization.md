@@ -16,7 +16,7 @@ Just some explaination below to know how to edit them.
 
 ---
 
-**WARNING** :
+**WARNINGS** :
 
 - First, never change their location and their names!
 
