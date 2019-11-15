@@ -34,59 +34,67 @@ For EVERY files the syntax for Variables is :
 Now file per file (with the following format) :
 
 name of the file :
-
+```
 - /*#!Text*/             : text               [text]
-
+```
 Tag with the synthax     quick description    example
 
 ---
 
 main.cpp :
+```
 - /*#!Header*/ : there will be your header                [reference to header.txt]
 - /*#!IncludeMain*/ : there will be all your .hpp include [#include "X.hpp"]
-
+```
 ---
 
 file.cpp :
+```
 - /*#!Header*/ : there will be your header                            [reference to header.txt]
 - /*#!IncludeCpp*/ : is the include to the hpp file for this cpp file [#include "X.hpp"]
 - /*#!ConstructorCpp*/ : is the contructor for your class             [X::X()]
 - /*#!InheritanceCpp*/ : if needed there will be the inheritance      [ : X()]
 - /*#!DestructorCpp*/ : is the destructor for your class              [X::~X()]
-
+```
 ---
 
 file.hpp :
+```
 - /*#!Header*/ : There will be your header                                    [reference to header.txt]
 - /*#!FileName*/ : is the name of your file and of your class                 [X]
 - /*#!IncludeInheritanceHpp*/ : Include to the source file of you inheritance [#include "X.hpp"]
 - /*#!InheritanceHpp*/ : if needed there will be the inheritance              [ : puclic X ]
 - /*#!ContructorMethod*/ : is the constructor inside your .hpp                [X();]
 - /*#!DestructorMethod*/ : is the destructor inside your .hpp                 [~X();]
-
+```
 ---
 
 interface.hpp :
+```
 - /*#!Header*/ : There will be your header                                    [reference to header.txt]
 - /*#!FileName*/ : is the name of your file and of your class                 [X]
 - /*#!IncludeInheritanceHpp*/ : Include to the source file of you inheritance [#include "X.hpp"]
 - /*#!InheritanceHpp*/ : if needed there will be the inheritance              [ : puclic X ]
-
+```
 ---
 
 makefile :
+```
 - /*#!ProgramName*/ : is the name of your programm      [X]
 - /*#!SrcMakefile*/ : there will be your source file(s) [src/.../X.cpp]
-
+```
 ---
 
 CMakeLists.txt :
+```
 - /*#!ProgramName*/ : is the name of your program     [X]
 - /*#!SrcCMake*/ : is the sources (.cpp) of your code [src/.../X.cpp]
 - /*#!IncCMake*/ : is the sources (.hpp) of your code [inc/.../X.hpp]
-
+```
 ---
 
 header.txt :
+```
 - Put your cpp header here.
 - If you don't want to use this feature, just don't write anything in.
+```
