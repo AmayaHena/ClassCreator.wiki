@@ -27,6 +27,7 @@ Will give you this architecture :
 *projectName*/inc/GameObject/Potion/Damage
 *projectName*/inc/GameObject/Player
 *projectName*/inc/GameObject/Enemy
+*projectName*/inc/GameObject/Weapon
 *projectName*/inc/GameObject/Weapon/Axe
 *projectName*/inc/GameObject/Weapon/Sword
 *projectName*/inc/GameObject/Weapon/Rock
@@ -35,6 +36,7 @@ Will give you this architecture :
 *projectName*/src/GameObject/Potion/Damage
 *projectName*/src/GameObject/Player
 *projectName*/src/GameObject/Enemy
+*projectName*/src/GameObject/Weapon
 *projectName*/src/GameObject/Weapon/Axe
 *projectName*/src/GameObject/Weapon/Sword
 *projectName*/src/GameObject/Weapon/Rock
