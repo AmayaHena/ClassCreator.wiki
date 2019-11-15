@@ -6,4 +6,4 @@ Theses files will present you some possibilities of customization.
 
 If you want to customs theses files, watch out about the tags.
 
-If you are doing something wrong this won't compile!
+If you are doing something wrong it won't compile!
