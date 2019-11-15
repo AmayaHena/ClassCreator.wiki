@@ -27,8 +27,7 @@ Just some explaination below to know how to edit them.
 For EVERY files the syntax for Variables is :
 
 (Admitting this tag name is "Variable".)
-
-/*#!Variable*/
+``` /*#!Variable*/ ```
 
 
 Now file per file (with the following format) :
