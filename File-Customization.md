@@ -16,7 +16,7 @@ Just some explaination below to know how to edit them.
 
 ---
 
-WARNING :
+**WARNING** :
 First, never change their location and their names!
 Second, watch out about the tag, if you don't pay attention it won't be able to compile!
 
